@@ -9,7 +9,7 @@ chardet==3.0.4
 click==7.1.2
 colorama==0.4.4
 commonmark==0.9.1
-configobj==5.0.6
+configobj==5.0.9
 dataclasses==0.7
 decorator==4.4.2
 dictdiffer==0.8.1
