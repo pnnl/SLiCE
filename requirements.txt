@@ -24,7 +24,7 @@ flatten-dict==0.3.0
 flufl.lock==3.2
 ftfy==5.9
 funcy==1.15
-future==0.18.2
+future==1.0.0
 gensim==3.8.3
 gitdb==4.0.5
 GitPython==3.1.11
